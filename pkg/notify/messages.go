@@ -58,7 +58,7 @@ type TaskStateUpdate struct {
 func WrapTaskStateUpdate(tsu *TaskStateUpdate) *Message {
 	var m Message
 
-	m.MainMessage = fmt.Sprintf("#task #id:%s\n%s", tsu.PublicID, tsu.Title)
+	m.MainMessage = fmt.Sprintf("#task #id:%s %s", tsu.PublicID, tsu.Title)
 	m.NotificationType = TaskStateUpdateKey
 
 	m.Fields = make(map[string]string)
@@ -111,7 +111,7 @@ type TaskValidation struct {
 func WrapTaskValidation(tv *TaskValidation) *Message {
 	var m Message
 
-	m.MainMessage = fmt.Sprintf("#task #id:%s\n%s", tv.PublicID, tv.Title)
+	m.MainMessage = fmt.Sprintf("#task #id:%s %s", tv.PublicID, tv.Title)
 	m.NotificationType = TaskValidationKey
 
 	m.Fields = make(map[string]string)
@@ -163,7 +163,7 @@ type TaskStepUpdate struct {
 func WrapTaskStepUpdate(tsu *TaskStepUpdate) *Message {
 	var m Message
 
-	m.MainMessage = fmt.Sprintf("#task #id:%s\n%s", tsu.PublicID, tsu.Title)
+	m.MainMessage = fmt.Sprintf("#task #id:%s %s", tsu.PublicID, tsu.Title)
 	m.NotificationType = TaskStepUpdateKey
 
 	m.Fields = make(map[string]string)
