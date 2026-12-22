@@ -49,7 +49,7 @@
   "devDependencies": {
     "@angular-builders/custom-webpack": "20.0.0",
     "@angular-devkit/build-angular": "20.3.43",
-    "@angular/cli": "20.3.43",
+    "@angular/cli": "22.3.2",
     "@angular/compiler-cli": "20.3.36",
     "@angular/language-service": "20.3.36",
     "@types/jasmine": "4.0.1",
